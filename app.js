@@ -14,7 +14,7 @@ var client = new MongoClient(uri);
 var collection = client.db("Stock").collection("PublicCompanies");
 
 // using an API key from Finnhub 
-var apiKey = process.env.FINHUBB_API_KEY;
+var apiKey = process.env.FINNHUB_API_KEY;
 
 // use the port 8080 locally
 var port = process.env.PORT || 8080;
