@@ -1,0 +1,17 @@
+{
+    "name": "stock-ticker-part2",
+    "version": "1.0.0",
+    "description": "app that looks up companies and stock tickers through mongoDB (with current prices from Finnhub API)",
+    "main": "app.js",
+    "scipts": {
+        "start": "node app.js"
+    },
+    "dependencies": {
+        "mongodb": "^7.9.0"
+    },
+    "author": "Natalie Arai",
+    "license": "ISC",
+    "engines": {
+        "node": ">=18"
+    }
+}

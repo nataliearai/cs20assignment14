@@ -1,0 +1,72 @@
+<!-- Natalie Arai
+     Assignment: Stock Ticker App part 2
+     home.html - search form for view 1
+-->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Stock Ticker Lookup</title>
+        <!-- styling for the home page -->
+        <style>
+            body {
+                font-family: Georgia, serif;
+                color: #1F2A24;
+                margin: 40px auto; 
+                padding: 0 20px;
+            }
+            h1 {
+                font-size: 32px; 
+                border-bottom: 3px double #1F2A24; 
+                padding-bottom: 8px;
+            }
+            label {
+                display: block; 
+                margin: 12px 0 6px; 
+                font-weight: bold;
+            }
+            input[type="text"] {
+                width: 100%; 
+                padding: 10px; 
+                font-size: 18px; 
+                border: 1px solid #1F2A24; 
+                box-sizing: border-box;
+            }
+            .choices label {
+                display: inline; 
+                font-weight: normal; 
+                margin-right: 18px;
+            }
+            input[type="submit"] {
+                margin-top: 18px; 
+                padding: 10px 26px; 
+                font-size: 18px; 
+                background-color: #2E6B4F;
+                color: #FFFFFF; 
+                border: none; 
+                cursor: pointer;
+            }
+            input[type="submit"]:hover {background-color: #1F4A36;}
+        </style>
+    </head>
+    <body>
+        <h1>Stock Ticker Lookup</h1>
+        <!-- create a form that sends the user's input to the /process route using a GET request-->
+        <form method="get" action="/process">
+            <label for="search">Company name or ticker symbol</label>
+            <!-- text field for search bar-->
+            <input type="text" name="search" id="search" required>
+            <label>I am searching by:</label>
+            <div class="choices"> <!-- radio buttons-->
+                <input type="radio" name="type" value="company" id="company" checked>
+                <label for="company">Company name</label>
+                <input type="radio" name="type" value="ticker" id="ticker">
+                <label for="ticker">Ticker symbol</label>
+            </div>
+            <!-- submission button-->
+            <input type="submit" value="Search">
+        </form>
+    </body>
+</html>
