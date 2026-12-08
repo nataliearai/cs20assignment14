@@ -9,7 +9,7 @@ var fs = require('fs');
 var {MongoClient} = require('mongodb');
 
 // connection string 
-var uri = process.env.MONGODB_URI || "mongodb+srv://nataliearai_db_user:mongo-pwd@cluster0.aewjps5.mongodb.net/";
+var uri = process.env.MONGODB_URI || "mongodb+srv://<username>:<password>@cluster0.aewjps5.mongodb.net/";
 var client = new MongoClient(uri);
 var collection = client.db("Stock").collection("PublicCompanies");
 
